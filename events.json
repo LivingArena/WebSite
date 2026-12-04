@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T03:40:31.655Z",
+  "updated_at": "2026-12-04T05:06:37.836Z",
   "sources": [
     "https://www.arena.it/calendario/",
     "https://www.arena.it/arena-opera-festival/calendario/",
@@ -959,6 +959,70 @@
       "url": "https://www.veronafiere.it/calendario-fiere/"
     },
     {
+      "date": "2027-02-10",
+      "category": "fair",
+      "title": "Concorso Sol d'Oro",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-02-11",
+      "category": "fair",
+      "title": "Concorso Sol d'Oro",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-02-12",
+      "category": "fair",
+      "title": "Concorso Sol d'Oro",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-02-13",
+      "category": "fair",
+      "title": "Concorso Sol d'Oro",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-02-14",
+      "category": "fair",
+      "title": "Concorso Sol d'Oro",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-02-15",
+      "category": "fair",
+      "title": "Concorso Sol d'Oro",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-02-16",
+      "category": "fair",
+      "title": "Concorso Sol d'Oro",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-02-17",
+      "category": "fair",
+      "title": "Concorso Sol d'Oro",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
       "date": "2027-02-28",
       "category": "fair",
       "title": "-",
@@ -977,7 +1041,7 @@
     {
       "date": "2027-03-06",
       "category": "fair",
-      "title": "Model Expo Italy - La fiera del modellismo",
+      "title": "ElettroExpo - Fiera dell'elettronica, dell'informatica e del radioamatore",
       "time": "",
       "place": "Veronafiere",
       "url": "https://www.veronafiere.it/calendario-fiere/"
@@ -985,14 +1049,6 @@
     {
       "date": "2027-03-06",
       "category": "fair",
-      "title": "ElettroExpo - Fiera dell'elettronica, dell'informatica e del radioamatore",
-      "time": "",
-      "place": "Veronafiere",
-      "url": "https://www.veronafiere.it/calendario-fiere/"
-    },
-    {
-      "date": "2027-03-07",
-      "category": "fair",
       "title": "Model Expo Italy - La fiera del modellismo",
       "time": "",
       "place": "Veronafiere",
@@ -1002,6 +1058,14 @@
       "date": "2027-03-07",
       "category": "fair",
       "title": "ElettroExpo - Fiera dell'elettronica, dell'informatica e del radioamatore",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-03-07",
+      "category": "fair",
+      "title": "Model Expo Italy - La fiera del modellismo",
       "time": "",
       "place": "Veronafiere",
       "url": "https://www.veronafiere.it/calendario-fiere/"
@@ -1137,7 +1201,7 @@
     {
       "date": "2027-04-11",
       "category": "fair",
-      "title": "Vinitaly - Salone internazionale del vino e dei distillati",
+      "title": "Enolitech - Il salone internazionale dedicato alle attrezzature del design, dei prodotti e delle tecnologie per la produzione di vino e birra",
       "time": "",
       "place": "Veronafiere",
       "url": "https://www.veronafiere.it/calendario-fiere/"
@@ -1145,14 +1209,6 @@
     {
       "date": "2027-04-11",
       "category": "fair",
-      "title": "Enolitech - Il salone internazionale dedicato alle attrezzature del design, dei prodotti e delle tecnologie per la produzione di vino e birra",
-      "time": "",
-      "place": "Veronafiere",
-      "url": "https://www.veronafiere.it/calendario-fiere/"
-    },
-    {
-      "date": "2027-04-12",
-      "category": "fair",
       "title": "Vinitaly - Salone internazionale del vino e dei distillati",
       "time": "",
       "place": "Veronafiere",
@@ -1167,7 +1223,7 @@
       "url": "https://www.veronafiere.it/calendario-fiere/"
     },
     {
-      "date": "2027-04-13",
+      "date": "2027-04-12",
       "category": "fair",
       "title": "Vinitaly - Salone internazionale del vino e dei distillati",
       "time": "",
@@ -1183,7 +1239,7 @@
       "url": "https://www.veronafiere.it/calendario-fiere/"
     },
     {
-      "date": "2027-04-14",
+      "date": "2027-04-13",
       "category": "fair",
       "title": "Vinitaly - Salone internazionale del vino e dei distillati",
       "time": "",
@@ -1194,6 +1250,14 @@
       "date": "2027-04-14",
       "category": "fair",
       "title": "Enolitech - Il salone internazionale dedicato alle attrezzature del design, dei prodotti e delle tecnologie per la produzione di vino e birra",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-04-14",
+      "category": "fair",
+      "title": "Vinitaly - Salone internazionale del vino e dei distillati",
       "time": "",
       "place": "Veronafiere",
       "url": "https://www.veronafiere.it/calendario-fiere/"
