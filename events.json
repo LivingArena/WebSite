@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T18:58:10.328Z",
+  "updated_at": "2026-12-14T20:40:53.319Z",
   "sources": [
     "https://www.arena.it/calendario/",
     "https://www.arena.it/arena-opera-festival/calendario/",
@@ -994,6 +994,14 @@
       "date": "2027-02-14",
       "category": "fair",
       "title": "Concorso Sol d'Oro",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-02-14",
+      "category": "fair",
+      "title": "Borsa scambio giocattolo d'epoca",
       "time": "",
       "place": "Veronafiere",
       "url": "https://www.veronafiere.it/calendario-fiere/"
