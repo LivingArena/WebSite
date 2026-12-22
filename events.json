@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T11:41:28.199Z",
+  "updated_at": "2026-12-22T11:20:57.744Z",
   "sources": [
     "https://www.arena.it/calendario/",
     "https://www.arena.it/arena-opera-festival/calendario/",
@@ -1049,7 +1049,7 @@
     {
       "date": "2027-03-06",
       "category": "fair",
-      "title": "ElettroExpo - Fiera dell'elettronica, dell'informatica e del radioamatore",
+      "title": "Model Expo Italy - La fiera del modellismo",
       "time": "",
       "place": "Veronafiere",
       "url": "https://www.veronafiere.it/calendario-fiere/"
@@ -1057,14 +1057,6 @@
     {
       "date": "2027-03-06",
       "category": "fair",
-      "title": "Model Expo Italy - La fiera del modellismo",
-      "time": "",
-      "place": "Veronafiere",
-      "url": "https://www.veronafiere.it/calendario-fiere/"
-    },
-    {
-      "date": "2027-03-07",
-      "category": "fair",
       "title": "ElettroExpo - Fiera dell'elettronica, dell'informatica e del radioamatore",
       "time": "",
       "place": "Veronafiere",
@@ -1074,6 +1066,14 @@
       "date": "2027-03-07",
       "category": "fair",
       "title": "Model Expo Italy - La fiera del modellismo",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-03-07",
+      "category": "fair",
+      "title": "ElettroExpo - Fiera dell'elettronica, dell'informatica e del radioamatore",
       "time": "",
       "place": "Veronafiere",
       "url": "https://www.veronafiere.it/calendario-fiere/"
@@ -1209,7 +1209,7 @@
     {
       "date": "2027-04-11",
       "category": "fair",
-      "title": "Enolitech - Il salone internazionale dedicato alle attrezzature del design, dei prodotti e delle tecnologie per la produzione di vino e birra",
+      "title": "Vinitaly - Salone internazionale del vino e dei distillati",
       "time": "",
       "place": "Veronafiere",
       "url": "https://www.veronafiere.it/calendario-fiere/"
@@ -1217,14 +1217,6 @@
     {
       "date": "2027-04-11",
       "category": "fair",
-      "title": "Vinitaly - Salone internazionale del vino e dei distillati",
-      "time": "",
-      "place": "Veronafiere",
-      "url": "https://www.veronafiere.it/calendario-fiere/"
-    },
-    {
-      "date": "2027-04-12",
-      "category": "fair",
       "title": "Enolitech - Il salone internazionale dedicato alle attrezzature del design, dei prodotti e delle tecnologie per la produzione di vino e birra",
       "time": "",
       "place": "Veronafiere",
@@ -1239,7 +1231,7 @@
       "url": "https://www.veronafiere.it/calendario-fiere/"
     },
     {
-      "date": "2027-04-13",
+      "date": "2027-04-12",
       "category": "fair",
       "title": "Enolitech - Il salone internazionale dedicato alle attrezzature del design, dei prodotti e delle tecnologie per la produzione di vino e birra",
       "time": "",
@@ -1255,7 +1247,7 @@
       "url": "https://www.veronafiere.it/calendario-fiere/"
     },
     {
-      "date": "2027-04-14",
+      "date": "2027-04-13",
       "category": "fair",
       "title": "Enolitech - Il salone internazionale dedicato alle attrezzature del design, dei prodotti e delle tecnologie per la produzione di vino e birra",
       "time": "",
@@ -1266,6 +1258,14 @@
       "date": "2027-04-14",
       "category": "fair",
       "title": "Vinitaly - Salone internazionale del vino e dei distillati",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-04-14",
+      "category": "fair",
+      "title": "Enolitech - Il salone internazionale dedicato alle attrezzature del design, dei prodotti e delle tecnologie per la produzione di vino e birra",
       "time": "",
       "place": "Veronafiere",
       "url": "https://www.veronafiere.it/calendario-fiere/"
@@ -1362,6 +1362,230 @@
       "date": "2027-06-11",
       "category": "fair",
       "title": "Experience Retail - L'evento italiano per i punti vendita",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-09-28",
+      "category": "fair",
+      "title": "-",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-10-01",
+      "category": "fair",
+      "title": "Marmomac - Mostra internazionale di marmi, design, macchine e tecnologie",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-10-13",
+      "category": "fair",
+      "title": "Solar & Storage Live Show - Sistemi Fotovoltaici, di Accumulo e Complementari",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-10-13",
+      "category": "fair",
+      "title": "MCTer Expo - Fiera Internazionale efficienza energetica e rinnovabili",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-10-14",
+      "category": "fair",
+      "title": "Solar & Storage Live Show - Sistemi Fotovoltaici, di Accumulo e Complementari",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-10-14",
+      "category": "fair",
+      "title": "MCTer Expo - Fiera Internazionale efficienza energetica e rinnovabili",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-11-04",
+      "category": "fair",
+      "title": "Fieracavalli",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-11-05",
+      "category": "fair",
+      "title": "Fieracavalli",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-11-06",
+      "category": "fair",
+      "title": "Fieracavalli",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-11-07",
+      "category": "fair",
+      "title": "Fieracavalli",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-11-17",
+      "category": "fair",
+      "title": "OIL&nonOIL-S&TC - Energie, carburanti e servizi per la mobilità",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-11-18",
+      "category": "fair",
+      "title": "OIL&nonOIL-S&TC - Energie, carburanti e servizi per la mobilità",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-11-18",
+      "category": "fair",
+      "title": "Numisfero Fall - Il mondo del collezionismo",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-11-19",
+      "category": "fair",
+      "title": "OIL&nonOIL-S&TC - Energie, carburanti e servizi per la mobilità",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-11-19",
+      "category": "fair",
+      "title": "Numisfero Fall - Il mondo del collezionismo",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-11-20",
+      "category": "fair",
+      "title": "Numisfero Fall - Il mondo del collezionismo",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-11-24",
+      "category": "fair",
+      "title": "JOB&Orienta - Mostra convegno nazionale - Orientamento, scuola, formazione,lavoro",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-11-25",
+      "category": "fair",
+      "title": "JOB&Orienta - Mostra convegno nazionale - Orientamento, scuola, formazione,lavoro",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-11-26",
+      "category": "fair",
+      "title": "JOB&Orienta - Mostra convegno nazionale - Orientamento, scuola, formazione,lavoro",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-11-26",
+      "category": "fair",
+      "title": "Artverona",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-11-26",
+      "category": "fair",
+      "title": "Verona Mineral Show - Fiera internazionale di minerali, fossili e preziosi",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-11-27",
+      "category": "fair",
+      "title": "JOB&Orienta - Mostra convegno nazionale - Orientamento, scuola, formazione,lavoro",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-11-27",
+      "category": "fair",
+      "title": "Artverona",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-11-27",
+      "category": "fair",
+      "title": "Verona Mineral Show - Fiera internazionale di minerali, fossili e preziosi",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-11-28",
+      "category": "fair",
+      "title": "Artverona",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-11-28",
+      "category": "fair",
+      "title": "Verona Mineral Show - Fiera internazionale di minerali, fossili e preziosi",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-11-30",
+      "category": "fair",
+      "title": "-",
+      "time": "",
+      "place": "Veronafiere",
+      "url": "https://www.veronafiere.it/calendario-fiere/"
+    },
+    {
+      "date": "2027-12-03",
+      "category": "fair",
+      "title": "Forum Risk Management - Calendario Italia 2027",
       "time": "",
       "place": "Veronafiere",
       "url": "https://www.veronafiere.it/calendario-fiere/"
